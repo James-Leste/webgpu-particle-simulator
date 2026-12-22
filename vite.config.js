@@ -9,10 +9,7 @@ export default defineConfig ({
     plugins : [
         glsl()
     ],
-
     build: {
-
         outDir: "./dist/"
-
     }
 });

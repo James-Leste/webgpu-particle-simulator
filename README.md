@@ -14,8 +14,8 @@ Keywords: ***computer graphics, web technology***
 1. Clone the repository and enter it:
 
    ```bash
-   git clone https://github.com/James-Leste/WebGPU_ParticlesSimulation.git
-   cd WebGPU_ParticlesSimulation
+   git clone https://github.com/James-Leste/webgpu-particle-simulator.git
+   cd webgpu-particle-simulator
    ```
 
 2. Start the development server. This installs dependencies first, then serves the app on port 8888:
